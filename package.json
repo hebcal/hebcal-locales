@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/hebcal/hebcal-locales#readme",
   "dependencies": {
-    "@hebcal/hdate": "^0.23.1"
+    "@hebcal/hdate": "^0.23.3"
   },
   "files": [
     "dist",
@@ -32,6 +32,6 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "gettext-parser": "^10.0.0"
+    "gettext-parser": "^10.0.4"
   }
 }
